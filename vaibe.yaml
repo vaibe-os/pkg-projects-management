@@ -8,3 +8,5 @@ package:
     directory: ./rules/
   skills:
     directory: ./skills/
+  guards:
+    directory: ./guards/
