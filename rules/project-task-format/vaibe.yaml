@@ -1,0 +1,8 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: project-task-format
+summary: Defines task IDs, task.md schemas, statuses, dependencies, and versioned results in vAIbe OS projects.
+version: 1.0.0
+rule:
+  main: RULE.md

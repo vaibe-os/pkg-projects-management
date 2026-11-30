@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: project-status
+summary: Report the current status of one vAIbe OS project or all active projects when no name is given.
+version: 1.0.0
+skill:
+  main: SKILL.md

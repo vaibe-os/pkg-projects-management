@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: project-create
+summary: Create a new vAIbe OS project with its README, visibility, and canonical folders.
+version: 1.0.0
+skill:
+  main: SKILL.md

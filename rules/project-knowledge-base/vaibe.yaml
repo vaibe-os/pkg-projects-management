@@ -1,0 +1,8 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: project-knowledge-base
+summary: Defines where to store current project knowledge, original evidence, private notes, and superseded material.
+version: 1.0.0
+rule:
+  main: RULE.md

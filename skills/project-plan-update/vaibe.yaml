@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: project-plan-update
+summary: Actualize the latest existing project plan in place using current task outcomes, priorities, and decisions.
+version: 1.0.0
+skill:
+  main: SKILL.md

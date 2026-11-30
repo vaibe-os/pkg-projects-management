@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: project-task-update
+summary: Revise an existing task card's brief, requirements, acceptance criteria, or dependencies without recreating the card.
+version: 1.0.0
+skill:
+  main: SKILL.md

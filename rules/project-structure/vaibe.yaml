@@ -1,0 +1,8 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: project-structure
+summary: Defines the vAIbe OS project directory, project README, names, visibility, and archive scope.
+version: 1.0.0
+rule:
+  main: RULE.md

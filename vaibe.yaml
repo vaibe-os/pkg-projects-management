@@ -1,0 +1,10 @@
+schema:
+  kind: Package
+  version: 1.0
+name: project-manager
+version: 1.0.0
+package:
+  rules:
+    directory: ./rules/
+  skills:
+    directory: ./skills/

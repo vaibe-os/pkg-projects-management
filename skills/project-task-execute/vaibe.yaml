@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: project-task-execute
+summary: Execute a selected task card, verify its requirements, and record versioned results and task status.
+version: 1.0.0
+skill:
+  main: SKILL.md

@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: project-plan-execute
+summary: Execute a project plan iteratively, choosing ready tasks in priority order and keeping task cards and the plan current.
+version: 1.0.0
+skill:
+  main: SKILL.md

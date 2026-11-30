@@ -1,0 +1,8 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: project-plan-format
+summary: Defines plan filenames, prioritization, live focus, task links, and the history log.
+version: 1.0.0
+rule:
+  main: RULE.md
