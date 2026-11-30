@@ -1,12 +1,14 @@
 ---
 name: project-create
-description: Create a new vAIbe OS project with its README, visibility, and canonical folders.
+description: Clarify the purpose of a new vAIbe OS project, then create its folder, README.md, AGENTS.md, and canonical subdirectories.
 ---
 
 # project-create
 
 Read [project structure](<.vaibe/packages/project-manager/rules/project-structure/RULE.md>).
+Use [project file outlines](references/project-files.md) when writing the two root Markdown files.
 
-1. Resolve the display name, short English directory slug, short description, goal, and visibility. Use team visibility by default and preserve established brand names in the display name. Check for an existing project or an archived project of the same name before creating anything.
-2. For a personal project, verify that Git ignores its path before creating project files.
-3. Create the required directories and a README with the visibility, description, goal, known resources, and dated metadata. Add details supported by the request. Record unknowns only when they affect the next step. Report the new path and visibility.
+1. Clarify the project before creating files. If the user gave only a name, ask what the project is about, what outcome they want, and whether it is personal or team work. Offer team visibility as the default. Ask only for information the user has not already provided. Wait for the reply when the purpose or outcome is unclear. A name alone is insufficient to start scaffolding.
+2. Resolve the path under `projects/`. If the user supplied a project name, reuse it as the directory name unless they provided a separate one. For example, “Создай проект База клиентов” followed by the project brief leads to `projects/База клиентов/`. Choose an English kebab-case name only when the user leaves naming to you. Check for a matching active or archived project before writing. For a personal project, verify that Git ignores its path before creating project files.
+3. Create `tasks/`, `meetings/`, `source-materials/`, and `knowledge-base/`. At the project root, write `README.md` with the confirmed description, goal, visibility, known resources, and metadata. Write `AGENTS.md` alongside it with a relative link to `README.md`, instructions for using the project directories, and any confirmed project-specific conventions.
+4. Verify that both Markdown files exist, contain the project brief or working instructions respectively, and that all required directories exist under the intended name. Report the project path, links to both files, and visibility.

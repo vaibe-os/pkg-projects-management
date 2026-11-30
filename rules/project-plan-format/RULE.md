@@ -1,6 +1,6 @@
 # Project plan format
 
-Store snapshots under `projects/{project-slug}/plans/План - {N} - {DD.MM.YYYY} - {TITLE}.md`. Select the latest plan by the highest numeric N. Create a new number for a new snapshot. When explicitly asked to actualize a plan, edit the latest snapshot in place and preserve its path and number.
+Store snapshots under `projects/{project-name}/plans/План - {N} - {DD.MM.YYYY} - {TITLE}.md`. Select the latest plan by the highest numeric N. Create a new number for a new snapshot. When explicitly asked to actualize a plan, edit the latest snapshot in place and preserve its path and number.
 
 Choose a sprint plan for near-term work, a full plan for a new phase or strategic review, or a checkpoint for a milestone. Use a project template when available. Start with a brief TL;DR covering the goal, current focus, and any live blocker. Follow with live decisions and blockers, actionable focus, unresolved questions with owners, a compact change log, and the backlog.
 
