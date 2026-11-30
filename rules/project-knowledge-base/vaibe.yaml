@@ -6,3 +6,4 @@ summary: Defines where to store current project knowledge, original evidence, pr
 version: 1.0.0
 rule:
   main: RULE.md
+  order: 4

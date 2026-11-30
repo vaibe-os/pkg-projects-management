@@ -2,7 +2,7 @@ schema:
   kind: Skill
   version: 1.0
 name: project-create
-summary: Clarify the purpose of a new vAIbe OS project, then create its folder, README.md, AGENTS.md, and canonical subdirectories.
+summary: Clarify a new vAIbe OS project's purpose, then create its manifest, README.md, AGENTS.md, and canonical subdirectories.
 version: 1.0.0
 skill:
   main: SKILL.md

@@ -6,3 +6,4 @@ summary: Defines where project meeting records, agendas, summaries, and action i
 version: 1.0.0
 rule:
   main: RULE.md
+  order: 3

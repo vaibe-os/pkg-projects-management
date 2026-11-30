@@ -2,7 +2,7 @@ schema:
   kind: Skill
   version: 1.0
 name: project-task-create
-summary: Create a numbered v2 task card with a clear outcome, requirements, context, dependencies, and ownership.
+summary: Create a numbered task with a manifest, a README for its requirements, and AGENTS.md for execution instructions.
 version: 1.0.0
 skill:
   main: SKILL.md

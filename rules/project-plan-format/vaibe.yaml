@@ -6,3 +6,4 @@ summary: Defines plan filenames, prioritization, live focus, task links, and the
 version: 1.0.0
 rule:
   main: RULE.md
+  order: 2

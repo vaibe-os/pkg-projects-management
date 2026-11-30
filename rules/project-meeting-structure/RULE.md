@@ -9,6 +9,6 @@ Keep one directory per meeting under `projects/{project-name}/meetings/`. For a 
 | `summary.md` | Project, date, participants if known, source link, concise outcomes, decisions, risks, next steps, and open questions |
 | `tasks.md` | Action items with their confirmed owner and deadline when known, plus links to existing or created task cards |
 
-Store supporting files beside the record. Create files only when their material exists. A meeting action item can reference a task card. Its live status belongs in `tasks/{NUM}-{task-name}/task.md`.
+Store supporting files beside the record. Create files only when their material exists. Link a meeting action item to `tasks/{NUM}-{task-name}/README.md` when it has a task. Its live status belongs in the task's `vaibe.yaml`.
 
 Example: `projects/База клиентов/meetings/Meeting 3. 30.11.2026 - Планирование импорта/summary.md`.
