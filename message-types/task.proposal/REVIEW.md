@@ -1,16 +1,9 @@
----
-name: project-task-proposal-review
-description: Present an inbound task proposal to the user, confirm their decision, and send the outcome to the original sender.
----
+# Handle a task proposal
 
-# Review an incoming task proposal
-
-Use `vaibe message inbox` to find `project-manager/task.proposal` version 1.
-Read the selected proposal with
-`vaibe message show --sender <sender> <message-id>`. Present the sender, title,
-expected outcome, and acceptance criteria as proposed work. Use the active
-harness's native question tool to offer acceptance, rejection, or deferral.
-Leave deferred proposals unchanged.
+Use this guide from the core `network-inbox` skill. Show the sender, title,
+expected outcome, and acceptance criteria. Ask the receiving user whether to
+accept, reject, or defer the proposal via the native question tool. Reuse a
+decision already made for this message. Leave deferred proposals pending.
 
 - On rejection, queue a result payload `{"decision":"rejected"}`. Include an
   explanation only if the user approves sharing it.

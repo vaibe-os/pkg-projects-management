@@ -1,8 +1,0 @@
-schema:
-  kind: Skill
-  version: 1.0
-name: project-task-proposal-review
-summary: Review an incoming task proposal and create a local task only after the receiving user confirms it.
-version: 1.0.0
-skill:
-  main: SKILL.md
