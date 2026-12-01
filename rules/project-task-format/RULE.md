@@ -27,6 +27,8 @@ related_to: []
 tags: []
 ```
 
+For tasks created from an inter-instance proposal, add optional `source_message` metadata with `sender` and `message_id` from the incoming message. Keep this identity when moving the task into the archive.
+
 Read status, priority, ownership, dates, result version, and dependencies from `vaibe.yaml`. Keep metadata out of the Markdown body. Follow the vocabulary declared in the project's `AGENTS.md` when the project defines one. Preserve fields owned by a tracker or other integration.
 
 Default statuses are `открыта`, `в процессе`, `на холде`, `выполнена`, `отказ`, and `архивировано`. Use `выполнена` for verified delivery, `отказ` for a closed task without delivery, and `на холде` for a pause. Archival changes both the folder and the status. Default priorities are `Критический`, `Высокий`, `Средний`, and `Низкий`.

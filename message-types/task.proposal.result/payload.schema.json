@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "const": "accepted"
+        },
+        "project": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        },
+        "task_id": {
+          "type": "string",
+          "pattern": "^[0-9]{3,}$",
+          "not": {
+            "pattern": "^0+$"
+          }
+        }
+      },
+      "required": [
+        "decision",
+        "project",
+        "task_id"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "const": "rejected"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        }
+      },
+      "required": [
+        "decision"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

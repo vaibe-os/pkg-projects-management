@@ -10,3 +10,5 @@ package:
     directory: ./skills/
   guards:
     directory: ./guards/
+  message_types:
+    directory: ./message-types/
