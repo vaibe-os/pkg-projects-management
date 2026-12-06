@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: project-member-format
+summary: Defines how to record and reference internal and external project participants in the instance's members directory.
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 5

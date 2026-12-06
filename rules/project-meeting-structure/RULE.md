@@ -11,4 +11,6 @@ Keep one directory per meeting under `projects/{project-name}/meetings/`. For a 
 
 Store supporting files beside the record. Create files only when their material exists. Link a meeting action item to `tasks/{NUM}-{task-name}/README.md` when it has a task. Its live status belongs in the task's `vaibe.yaml`.
 
+When a recorded participant has a [member record](.vaibe/packages/project-manager/rules/project-member-format/RULE.md), link to its README from the meeting summary.
+
 Example: `projects/База клиентов/meetings/Meeting 3. 30.11.2026 - Планирование импорта/summary.md`.

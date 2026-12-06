@@ -10,6 +10,8 @@ Use the project-root `AGENTS.md` for instructions that apply to work within the 
 
 Keep the README as an index for people and AGENTS.md as a short reading order and working agreement for agents. Link to the document that owns each fact. Use task cards for delivery state and meeting records for meeting history. After work changes a documented fact, revise the stale statement at its source.
 
+When project participants are known, link their member records from the project README. Store these records in the instance-level `members/` directory and follow the [project member format](.vaibe/packages/project-manager/rules/project-member-format/RULE.md).
+
 Track project directories in the instance repository. Anyone with access to that repository can read its projects.
 
 Archived projects live under `projects/_archive/`. Include them in searches and reports only when explicitly requested. Read project-local instructions before changing an existing project.

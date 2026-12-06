@@ -23,6 +23,8 @@ Use the creation date and current project status. Set `parent` to the parent pro
 3. `## О проекте` for the goal, intended outcome, and relevant context.
 4. `## Ресурсы` for confirmed links to repositories, documents, or tools.
 
+List confirmed participants with links to their records when available, for example `../../members/maya-lin/README.md`.
+
 Add a short knowledge index when the project has durable references. Link to task and plan files for current work.
 
 ## AGENTS.md
