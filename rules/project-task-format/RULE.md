@@ -17,7 +17,7 @@ id: "001"
 project: "База клиентов"
 status: "открыта"
 priority: "Средний"
-assignee: "vAIbe-OS"
+assignee: "vaibe-os"
 reviewer: null
 created: "YYYY-MM-DD"
 completed: null
@@ -35,8 +35,8 @@ Default statuses are `открыта`, `в процессе`, `на холде`,
 
 Use `Средний` when priority is unknown. Preserve stored values during read-only work.
 
-Use `depends_on` for prerequisites and `related_to` for associations. Use quoted IDs such as `"010"` within the project. Across projects, use the actual project folder name followed by the task ID, such as `"another-project/010"` or `"База клиентов/010"`. A required upstream artifact remains a dependency after delivery. Use one assignee and an optional reviewer. Prefer role-qualified entries from `team/` when a roster exists.
+Use `depends_on` for prerequisites and `related_to` for associations. Use quoted IDs such as `"010"` within the project. Across projects, use the actual project folder name followed by the task ID, such as `"another-project/010"` or `"База клиентов/010"`. A required upstream artifact remains a dependency after delivery. Use one assignee and an optional reviewer. Resolve both usernames against the owning project's `members` list and their instance-level member cards.
 
-Use `vAIbe-OS` when the agent owns the work, `не назначен` for unassigned work, and `null` when no reviewer is assigned. If the roster declares roles, check each person's corresponding role before assigning them.
+Use `vaibe-os` when the agent owns the work, `не назначен` for unassigned work, and `null` when no reviewer is assigned. Internal and external members can fill either task role. Use `project-membership` when the user confirms that a new assignee or reviewer should join the project.
 
 Save file deliverables under the next numeric `results/v{N}/` and keep previous versions. On delivery set `completed` and `result_version` in the manifest. Use the delivered `v{N}` or `inline` for changes outside `results/`. Link the evidence under `## Результаты выполнения` in the README.

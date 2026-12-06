@@ -5,7 +5,7 @@ description: Create a numbered task with a manifest, a README for its requiremen
 
 # project-task-create
 
-Read [task format](<.vaibe/packages/project-manager/rules/project-task-format/RULE.md>). Resolve the project and read its manifest, README, local instructions, related tasks, and relevant knowledge. Identify the requested outcome, acceptance criteria, project boundaries, prerequisites, and supplied source links. Ask only for missing decisions that materially affect the task. Use the team roster when available to identify the assignee and reviewer.
+Read [task format](<.vaibe/packages/project-manager/rules/project-task-format/RULE.md>). Resolve the project and read its manifest, README, local instructions, related tasks, and relevant knowledge. Identify the requested outcome, acceptance criteria, project boundaries, prerequisites, and supplied source links. Ask only for missing decisions that materially affect the task. Use usernames from the project's `members` list for the assignee and reviewer. When the user confirms a new member, use `project-membership` before assigning them.
 
 Check live and archived task manifests for duplicates and allocate the next number. Preserve an explicitly supplied task name in the numbered folder, for example `tasks/014-Проверить импорт/`. Use English kebab-case when choosing the directory name yourself.
 

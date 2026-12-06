@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: project-member-create
+summary: Create an internal or external participant record in the instance's members directory.
+version: 1.0.0
+skill:
+  main: SKILL.md

@@ -2,7 +2,7 @@ schema:
   kind: Guard
   version: 1.0
 name: project-integrity
-summary: Checks project layout and metadata, task IDs and results, archive status, and roster roles.
+summary: Checks project layout and metadata, task IDs and results, archive status, project membership, and task assignments.
 version: 1.0.0
 guard:
   check: project-integrity

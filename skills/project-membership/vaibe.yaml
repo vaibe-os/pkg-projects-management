@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: project-membership
+summary: List, add, or remove project members and synchronize the project's manifest, README.md, and AGENTS.md.
+version: 1.0.0
+skill:
+  main: SKILL.md

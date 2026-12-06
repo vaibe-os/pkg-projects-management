@@ -7,6 +7,10 @@ a unique username that works as a single portable path segment. When a supplied
 username is taken or needs a different spelling for the path, confirm the
 alternative with the user.
 
+Installing the project-manager package creates the built-in AI agent's card at
+`members/vaibe-os/`. Keep its username reserved for vAIbe-OS. It is an
+internal participant with an empty contact list.
+
 Each member directory contains three files.
 
 | File | Contents |
@@ -39,8 +43,9 @@ contacts:
   item has a channel name and a contact value stored as a string. Use lowercase
   identifiers such as `telegram`, `email`, and `github`. Other channels are
   allowed. Use `contacts: []` when no details are available.
-- Link a project participant from the project README to their member README.
-  Reuse the same record in meeting notes when the participant is known.
+- Refer to participants by username in the project manifest. Link their member
+  README from both the project's README and AGENTS.md. Reuse the same record
+  in meeting notes when the participant is known.
 - Create member records for project participation. Keep general contact
   collection and maintenance in the separate contacts extension.
 
