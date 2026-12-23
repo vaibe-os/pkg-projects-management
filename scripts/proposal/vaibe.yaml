@@ -1,0 +1,10 @@
+schema: {kind: Script, version: 1.0}
+name: proposal
+summary: Validate and format a received task proposal for review.
+script:
+  runtime: starlark
+  main: main.star
+  commands:
+    render: {summary: Prepare a review description for the core mailbox}
+    recommend: {summary: Add an authorized project suggestion to a validated proposal}
+    preflight: {summary: Check the complete review text before delivery}

@@ -1,0 +1,7 @@
+schema: {kind: MessageType, version: 1.0}
+name: task.proposal.answer
+summary: A linked clarification answer on an open task proposal.
+message_type:
+  version: 1
+  payload_schema: payload.schema.json
+  preflight: proposal

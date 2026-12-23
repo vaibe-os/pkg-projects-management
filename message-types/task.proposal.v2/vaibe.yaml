@@ -1,0 +1,9 @@
+schema:
+  kind: MessageType
+  version: 1.0
+name: task.proposal
+summary: Proposes a task for review by the receiving instance.
+message_type:
+  version: 2
+  payload_schema: payload.schema.json
+  preflight: proposal

@@ -1,0 +1,12 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: project-integrity
+summary: Checks project layout and metadata, task IDs and results, archive layout, project membership, and task assignments.
+version: 1.0.0
+guard:
+  script: integrity
+  check: project-integrity
+  severity: error
+  options:
+    scope: workspace

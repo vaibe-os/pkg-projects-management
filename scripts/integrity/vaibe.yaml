@@ -1,0 +1,9 @@
+schema: {kind: Script, version: 1.0}
+name: integrity
+summary: Verify project layout, local relationships and artifacts.
+script:
+  runtime: starlark
+  main: main.star
+  commands:
+    guard:
+      summary: Check all projects in the instance.
