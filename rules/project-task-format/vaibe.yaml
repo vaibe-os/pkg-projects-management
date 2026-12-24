@@ -2,7 +2,7 @@ schema:
   kind: Rule
   version: 1.0
 name: project-task-format
-summary: Defines the task manifest, README, agent instructions, statuses, dependencies, and versioned results.
+summary: Keep delivered results open for human review. Close only the exact accepted version with evidence. Read prior decisions before resuming.
 version: 1.0.0
 rule:
   main: RULE.md

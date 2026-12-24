@@ -43,8 +43,7 @@ contacts:
   item has a channel name and a contact value stored as a string. Use lowercase
   identifiers such as `telegram`, `email`, and `github`. Other channels are
   allowed. Use `contacts: []` when no details are available.
-- Refer to participants by username in the project manifest. Link their member
-  README from both the project's README and AGENTS.md. Reuse the same record
+- Refer to participants by username in the project manifest. Link each member README from the project AGENTS.md. Apply the project structure rule to the human-facing roster. Reuse the same record
   in meeting notes when the participant is known.
 - Create member records for project participation. Keep general contact
   collection and maintenance in the separate contacts extension.

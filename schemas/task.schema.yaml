@@ -93,7 +93,21 @@ properties:
     - string
     - 'null'
     pattern: ^(?:inline|v[1-9][0-9]*)$
-    description: Delivered result directory version or inline, with null before delivery.
+    description: Delivered result directory version or inline, with null before acceptance.
+  review:
+    type: object
+    required: [version, decision]
+    additionalProperties: false
+    properties:
+      version: {type: string, pattern: '^(inline|v[1-9][0-9]*)$'}
+      decision: {enum: [pending, changes-requested, accepted]}
+      by: {type: string, pattern: '\S'}
+      evidence: {type: string, pattern: '\S'}
+    if:
+      properties:
+        decision: {enum: [accepted, changes-requested]}
+    then:
+      required: [by, evidence]
   depends_on:
     type: array
     description: Prerequisite task IDs or project directory/task ID references.
@@ -110,10 +124,15 @@ properties:
     type: object
     description: Origin of a task created from an incoming proposal.
     properties:
+      server: {type: string, minLength: 1}
       sender:
-        $ref: '#/definitions/networkID'
+        oneOf:
+        - $ref: '#/definitions/networkID'
+        - {type: string, pattern: '^[1-9][0-9]*$'}
       message_id:
-        $ref: '#/definitions/networkID'
+        oneOf:
+        - $ref: '#/definitions/networkID'
+        - {type: string, pattern: '^[1-9][0-9]*$'}
     required:
     - sender
     - message_id
@@ -143,6 +162,7 @@ required:
 - project
 - status
 - priority
+- assignee
 - created
 if:
   properties:
@@ -154,7 +174,11 @@ then:
   required:
   - completed
   - result_version
+  - review
   properties:
+    review:
+      properties:
+        decision: {const: accepted}
     completed:
       type: string
       format: date

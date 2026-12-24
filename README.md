@@ -3,7 +3,7 @@
 [![Latest release](https://img.shields.io/github/v/release/vaibe-os/project-management)](https://github.com/vaibe-os/project-management/releases/latest) ![Build not configured](https://img.shields.io/badge/build-not_configured-lightgrey)
 
 Keep projects, tasks, plans and meeting notes in your instance.
-Each project identifies its participants. A task records who owns the work and where to find the result.
+Each project identifies its participants. The README lists people when at least two participate. Results stay open until a person accepts the exact version. See the [review protocol](rules/project-task-format/RULE.md#review-protocol). A task records who owns the work and where to find the result.
 
 ## Install
 
