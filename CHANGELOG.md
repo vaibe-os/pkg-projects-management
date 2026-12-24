@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.0] — 2026-12-24
+
 ### Changed
 
 - Clarify goals before creating a project, keep execution separate from creating a task and preserve reviewer decisions across sessions.

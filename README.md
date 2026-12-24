@@ -10,7 +10,7 @@ Each project identifies its participants. The README lists people when at least 
 Run these commands from an existing [vAIbe-OS instance](https://github.com/vaibe-os/core#create-an-instance) with Git and the CLI installed.
 
 ```sh
-vaibe package install github.com/vaibe-os/project-management@v0.1.0
+vaibe package install github.com/vaibe-os/project-management@v0.2.0
 vaibe instance guards
 ```
 
